@@ -33,8 +33,9 @@ from PyQt6.QtGui import QPainter, QImage, QColor, QTransform, QContextMenuEvent
 from PyQt6.QtCore import Qt, QTimer, QPointF
 
 from sticknodes_compat.model_anim import (
-    Project, SceneObject, Limb, Transform, image_matrix,
+    Project, SceneObject, Limb, Transform,
 )
+from sticknodes_compat.render_scene import image_matrix
 from sticknodes_compat.defaults import default_stickman
 from sticknodes_compat import io_nodes, render_svg, render_scene, import_any
 from sticknodes_compat.model import (
