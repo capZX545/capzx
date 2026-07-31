@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-107.5 -225.2 181.7 359.1" width="600" height="600">
+<rect x="-107.5" y="-225.2" width="181.7" height="359.1" fill="#ffffff"/>
+<line x1="0.00" y1="0.00" x2="0.00" y2="0.00" stroke="#202020" stroke-width="20" stroke-linecap="round"/>
+<line x1="0.00" y1="0.00" x2="0.00" y2="-110.00" stroke="#202020" stroke-width="22" stroke-linecap="round"/>
+<circle cx="-45.00" cy="-110.00" r="22.50" fill="none" stroke="#202020" stroke-width="2"/>
+<circle cx="-45.00" cy="-110.00" r="0.50" fill="#202020" stroke="#202020" stroke-width="2"/>
+<line x1="0.00" y1="-110.00" x2="-27.36" y2="-34.82" stroke="#202020" stroke-width="16" stroke-linecap="butt"/>
+<line x1="0.00" y1="-110.00" x2="-27.36" y2="-185.18" stroke="#202020" stroke-width="16" stroke-linecap="butt"/>
+<line x1="0.00" y1="0.00" x2="-34.20" y2="93.97" stroke="#202020" stroke-width="18" stroke-linecap="butt"/>
+<line x1="0.00" y1="0.00" x2="34.20" y2="93.97" stroke="#202020" stroke-width="18" stroke-linecap="butt"/>
+</svg>

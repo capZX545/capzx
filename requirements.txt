@@ -1,0 +1,4 @@
+# Desktop editor for Stick Nodes-compatible .nodes files
+PyQt6>=6.4
+pillow>=9.0
+pyinstaller>=6.0
