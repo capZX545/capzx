@@ -15,8 +15,12 @@ jobs:
           python-version: "3.11"
       - run: python -m pip install --upgrade pip
       - run: pip install -r requirements.txt
-      - run: pyinstaller --noconfirm --onefile --windowed --name StickNodesClone app/main_window.py
+      - name: Build main editor exe
+        run: python -m PyInstaller --noconfirm --onefile --windowed --name StickNodesClone --collect-submodules PyQt6 --collect-submodules sticknodes_compat app\main_window.py
+      - name: Build installer (setup) exe
+        continue-on-error: true
+        run: python -m PyInstaller --noconfirm --onefile --windowed --name StickNodesClone-Setup installer.py
       - uses: actions/upload-artifact@v4
         with:
           name: StickNodesClone-Windows
-          path: dist/StickNodesClone.exe
+          path: dist

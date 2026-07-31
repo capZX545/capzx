@@ -459,8 +459,12 @@ class PropertiesPanel(QWidget):
         self.nang = QDoubleSpinBox(); self.nang.setRange(-360, 360)
         self.nthick = QSpinBox(); self.nthick.setRange(1, 400)
         self.nstatic = QComboBox(); self.nstatic.addItems(["No", "Yes"])
-        for w in (self.type_cb, self.nlen, self.nang, self.nthick, self.nstatic):
-            w.currentIndexChanged.connect(self._apply_node)
+        # QComboBox uses currentIndexChanged; spinboxes use valueChanged
+        self.type_cb.currentIndexChanged.connect(self._apply_node)
+        self.nlen.valueChanged.connect(self._apply_node)
+        self.nang.valueChanged.connect(self._apply_node)
+        self.nthick.valueChanged.connect(self._apply_node)
+        self.nstatic.currentIndexChanged.connect(self._apply_node)
         n_l.addRow("Type", self.type_cb)
         n_l.addRow("Length", self.nlen)
         n_l.addRow("Angle", self.nang)
